@@ -1,0 +1,6 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/venv/bin/python",//Utiliser le Python qui se trouve dans mon environnement virtuel venv
+  "python.analysis.extraPaths": ["./"],
+  "python.terminal.activateEnvironment": true,
+  "python-envs.pythonProjects": []
+}
